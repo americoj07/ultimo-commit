@@ -135,6 +135,15 @@ export function Home() {
                     <p>De las mejores marcas.</p>
                     <button class="btn-select">Explorar</button>
                 </div>
+
+                 <div class="store-card">
+                    <div class="icon-circle">
+                        <img src="./src/components/img/gef-logo-png_seeklogo-59796.png" alt="Gef">
+                    </div>
+                    <h3>Gef</h3>
+                    <p>La marca que conecta contigo.</p>
+                    <button class="btn-select">Explorar</button>
+                </div>
             </div>
         </main>
     </section>
