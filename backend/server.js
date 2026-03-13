@@ -11,9 +11,9 @@ app.use(express.json());
 
 const db = mysql.createConnection({
     host    : "localhost",
-    user    : "root",          // tu usuario de MySQL
-    password: "ame1234",       // tu contraseña de MySQL
-    database: "zyntra"         // el nombre de tu base de datos
+    user    : "root",
+    password: "ame1234",
+    database: "zyntra"         
 });
 
 db.connect((err) => {
@@ -21,7 +21,7 @@ db.connect((err) => {
         console.error("Error al conectar a MySQL:", err);
         return;
     }
-    console.log("Conectado a MySQL ✅");
+    console.log("Conectado a MySQL ");
 });
 
 

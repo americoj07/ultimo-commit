@@ -1,6 +1,6 @@
 import './Offers.css'
 
-// ✅ Funciones globales accesibles desde el HTML
+//  Funciones globales accesibles desde el HTML
 window.showLoginMessage = function() {
     document.getElementById('loginModal').style.display = 'flex';
 }
@@ -19,7 +19,7 @@ export function Offers (){
     </header>
 
     <section class="offers-grid">
-        <div class="offer-card" onclick="showLoginMessage()">
+        <div class="offer-card" >
             <div class="discount-tag">-50%</div>
             <div class="offer-image"><i class="fas fa-plug"></i></div>
             <div class="offer-body">
@@ -29,14 +29,11 @@ export function Offers (){
                     <span class="old-p">$1.800.000</span>
                     <span class="new-p">$900.000</span>
                 </div>
-                <div class="lock-zone">
-                    <i class="fas fa-lock"></i> <span class="blur-txt">Tienda Bloqueada</span>
-                </div>
-                <button class="btn-card">Revelar Tienda</button>
+                <a href="https://www.exito.com/audifono-bt-noise-cancelling-n-sony-wh-ch720nb-3125865/p" target="_blank"><button class="btn-card">Revelar Tienda</button></a>
             </div>
         </div>
 
-        <div class="offer-card" onclick="showLoginMessage()">
+        <div class="offer-card">
             <div class="discount-tag">-25%</div>
             <div class="offer-image"><i class="fas fa-utensils"></i></div>
             <div class="offer-body">
@@ -46,14 +43,11 @@ export function Offers (){
                     <span class="old-p">$450.000</span>
                     <span class="new-p">$337.500</span>
                 </div>
-                <div class="lock-zone">
-                    <i class="fas fa-lock"></i> <span class="blur-txt">Tienda Bloqueada</span>
-                </div>
-                <button class="btn-card">Revelar Tienda</button>
+                <a href="https://www.falabella.com.co/falabella-co/product/72839312/Freidora-de-aire-Holstein-con-ventana-de-visualizacion-7,2-lt/72839312" target="_blank"><button class="btn-card">Revelar Tienda</button></a>
             </div>
         </div>
 
-        <div class="offer-card" onclick="showLoginMessage()">
+        <div class="offer-card">
             <div class="discount-tag">-15%</div>
             <div class="offer-image"><i class="fas fa-bicycle"></i></div>
             <div class="offer-body">
@@ -63,14 +57,11 @@ export function Offers (){
                     <span class="old-p">$2.100.000</span>
                     <span class="new-p">$1.785.000</span>
                 </div>
-                <div class="lock-zone">
-                    <i class="fas fa-lock"></i> <span class="blur-txt">Tienda Bloqueada</span>
-                </div>
-                <button class="btn-card">Revelar Tienda</button>
+                <a href="https://www.exito.com/bicicleta-montana-venzo-r-29-venazm-3201632/p" target="_blank"><button class="btn-card">Revelar Tienda</button></a>
             </div>
         </div>
     </section>
-
+ 
     <div id="loginModal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-icon"><i class="fas fa-shield-halved"></i></div>
